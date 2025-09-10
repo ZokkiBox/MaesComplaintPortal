@@ -1,0 +1,12 @@
+body{font-family:Poppins,sans-serif;margin:0}
+.bg{position:fixed;inset:0;background:url('assets/couple.jpg') center/cover no-repeat;filter:brightness(.8)}
+.card{max-width:700px;margin:5vh auto;padding:2rem;background:#fff8fd;border-radius:20px;box-shadow:0 8px 20px rgba(0,0,0,.2)}
+.title{font-family:Pacifico,cursive;color:#45243a;text-align:center}
+.subtitle{text-align:center;opacity:.8}
+.field{margin:1rem 0;display:block}
+.field span{display:block;margin-bottom:.3rem;font-weight:600}
+input,textarea,select{width:100%;padding:.8rem;border:2px solid #ffc1d9;border-radius:12px}
+.btn{background:#ff79b0;color:#fff;padding:.8rem 1.2rem;border:none;border-radius:999px;font-weight:700;cursor:pointer}
+.hidden{display:none}
+.success{text-align:center}
+.pill{padding:.5rem 1rem;background:#fff;border:2px solid #ff79b0;border-radius:999px;text-decoration:none;color:#45243a}

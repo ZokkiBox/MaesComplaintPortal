@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Grievance Portal 💖</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg"></div>
+  <main class="card">
+    <header class="card__header">
+      <h1 class="title">Grievance Portal, <span id="petName">mouse</span> 🐭</h1>
+      <p class="subtitle">As requested, you can submit your cute little grievances for my viewing pleasure.</p>
+    </header>
+
+    <form id="grievanceForm" class="form">
+      <div class="twocol">
+        <label class="field">
+          <span>Title</span>
+          <input type="text" name="title" placeholder="Quick title..." required />
+        </label>
+
+        <label class="field">
+          <span>Your Name (optional)</span>
+          <input type="text" name="name" placeholder="So I can greet you properly 💗" />
+        </label>
+      </div>
+
+      <label class="field">
+        <span>What's bothering you?</span>
+        <textarea name="message" rows="4" placeholder="Tell me everything..." required></textarea>
+      </label>
+
+      <div class="twocol">
+        <label class="field">
+          <span>Mood</span>
+          <select name="mood">
+            <option value="🥺">🥺 Tender</option>
+            <option value="😤">😤 Annoyed</option>
+            <option value="😢">😢 Sad</option>
+            <option value="😵">😵 Confused</option>
+            <option value="😡">😡 Big Mad</option>
+            <option value="😊">😊 Just sharing</option>
+            <option value="😍">😍 Lovey</option>
+            <option value="🤔">🤔 Thoughtful</option>
+            <option value="😂">😂 Silly</option>
+            <option value="🤯">🤯 Overwhelmed</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Severity (1–10)</span>
+          <select name="severity">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+            <option value="7">7</option>
+            <option value="8">8</option>
+            <option value="9">9</option>
+            <option value="10">10</option>
+          </select>
+        </label>
+      </div>
+
+      <label class="field">
+        <span>Desired vibe from me</span>
+        <select name="response">
+          <option value="listen">Just listen &amp; validate</option>
+          <option value="solutions">Help me fix it</option>
+          <option value="cuddle">Cuddles + snacks</option>
+          <option value="apology">You probably owe me an apology 😌</option>
+        </select>
+      </label>
+
+      <div class="ack">
+        By submitting, your note gets tucked safely into my private inbox. I'll read it soon and think about it. 💌
+      </div>
+
+      <button class="btn" type="submit">Send to Him 💘</button>
+    </form>
+
+    <section class="success hidden" id="success">
+      <h2>Thank you, <span id="who">love</span> 💞</h2>
+      <p>Your grievance has been sent to <span id="toName">Your Boyfriend</span>. He will get back to you very soon<br><small>(He will think about it.)</small></p>
+      <button class="btn" id="another">Submit Another</button>
+    </section>
+
+    <footer class="footer">
+      <a class="pill" href="inbox.html">For Him → Inbox</a>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

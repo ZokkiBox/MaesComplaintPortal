@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Inbox 💌</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="inbox">
+  <div class="bg"></div>
+  <main class="card">
+    <header class="card__header">
+      <h1 class="title">Inbox 💌</h1>
+      <p class="subtitle">Private messages saved in your browser.</p>
+    </header>
+
+    <section id="gate" class="gate">
+      <input type="password" id="passcode" placeholder="Enter passcode" />
+      <button class="btn" id="unlock">Unlock</button>
+      <p class="tiny">Default passcode is <code>heart</code>.</p>
+    </section>
+
+    <section id="inbox" class="hidden">
+      <div id="items" class="list"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
